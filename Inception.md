@@ -9,3 +9,7 @@
 | [HU04](HU04) | Consultar la información detallada de un artista | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese | |
 | [HU10](HU10) | Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales. | |
 | [HU15](HU15) | Agregar un álbum a un artista  | Como coleccionista quiero agregar un álbum a un artista para actualizar su información. | |
+
+## Reuniones
+* [Evidencia reunión semana 1]()
+* [Evidencia reunión semana 2]()
