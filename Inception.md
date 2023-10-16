@@ -11,5 +11,5 @@
 | [HU15](HU15) | Agregar un álbum a un artista  | Como coleccionista quiero agregar un álbum a un artista para actualizar su información. |[@lrozoq](https://github.com/Lrozoq)|
 
 ## Reuniones
-* [Evidencia reunión semana 1]()
+* [Evidencia reunión semana 1](https://uniandes-my.sharepoint.com/:w:/g/personal/c_wilchesv_uniandes_edu_co/EZpylDXhICdDozS2RN2BflQB3s9VtB5Te6DukcDI-tFmAA?e=0wvETo)
 * [Evidencia reunión semana 2]()
