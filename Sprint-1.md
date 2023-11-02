@@ -8,5 +8,7 @@
 
 ## Diseño arquitectónico
 ### Diagrama de clases
+![ConceptualModel](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/assets/124113820/8e9099fe-e6fa-4434-aed7-c1287e34907b)
+
 ### Diagrama de componentes
 ### Diagrama de paquetes
