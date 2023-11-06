@@ -16,3 +16,4 @@
 ![image](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/assets/38675783/9137b813-ffbd-4ad8-ad9f-99fd0a780d50)
 
 ### Diagrama de paquetes
+![image](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/assets/141884391/085b4ca0-1c4d-41b4-b7f6-14b9ada0a0e4)
