@@ -3,7 +3,7 @@
 * [Inventarios pruebas exploratorias](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/files/13262248/Inventarios.pruebas.exploratorias_vinilos.xlsx)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/c_wilchesv_uniandes_edu_co/EatM3PSLtYVDvqtoGoJE_gkBXr4tsA14HLNMortqO7Fq3w?e=8KpfYm)
 ## Aplicación
-* [Descargar APK]()
+* [Descargar APK](https://uniandes-my.sharepoint.com/:u:/g/personal/c_wilchesv_uniandes_edu_co/ERbyZqwzpDxPiFjOtovQxhsB8ZW1wLza3YNAcBN7wFvYUA?e=5oXrcP)
 ## Reuniones
 * [Evidencia reunión semana 3](https://uniandes-my.sharepoint.com/:v:/g/personal/c_wilchesv_uniandes_edu_co/EbB8VNqEiQtFl5Qh4Bd2_JsBqMsrYwBNYDzeuKcAIkkBUw?e=uBkKKp)
 * [Evidencia reunión semana 4](https://uniandes-my.sharepoint.com/:v:/g/personal/c_wilchesv_uniandes_edu_co/ERp29hkQ9otJk2LOgufjRWUBQtB7LSvUHgA-MKykdiYsgg?e=na6b6d)
