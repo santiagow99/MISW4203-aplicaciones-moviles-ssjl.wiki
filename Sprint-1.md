@@ -1,7 +1,8 @@
 ## Documentos
 * [Retrospectiva Sprint 1](https://uniandes-my.sharepoint.com/:p:/g/personal/c_wilchesv_uniandes_edu_co/ERfRpIingU5CrEkz4I_EXQEBbh1Obep1c5hwGL31xJFIXA?e=Kdu6Om)
 * [Inventarios pruebas exploratorias](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/files/13262248/Inventarios.pruebas.exploratorias_vinilos.xlsx)
-* [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/c_wilchesv_uniandes_edu_co/EatM3PSLtYVDvqtoGoJE_gkBXr4tsA14HLNMortqO7Fq3w?e=8KpfYm)
+* [Estrategía de pruebas](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/files/13262558/Estrategia.de.pruebas.pdf)
+
 ## Aplicación
 * [Descargar APK](https://uniandes-my.sharepoint.com/:u:/g/personal/c_wilchesv_uniandes_edu_co/ERbyZqwzpDxPiFjOtovQxhsB8ZW1wLza3YNAcBN7wFvYUA?e=5oXrcP)
 ## Reuniones
