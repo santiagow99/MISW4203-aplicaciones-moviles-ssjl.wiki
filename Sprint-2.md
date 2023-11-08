@@ -1,1 +1,17 @@
-Sprint 2
+## Documentos
+* [Retrospectiva Sprint 2](https://uniandes-my.sharepoint.com/:p:/g/personal/c_wilchesv_uniandes_edu_co/EU3drAteG4pDnEoYko0hm8QBIZdPx6IotZLdRHtX_DdORQ?e=hg5Qo3)
+
+## Aplicación
+* [Descargar APK]()
+
+## Reuniones
+* [Evidencia reunión semana 4](https://uniandes-my.sharepoint.com/:v:/g/personal/c_wilchesv_uniandes_edu_co/EYoCx7QEtR1HjWLOX37yDQ0B3xSr4pnkcPdiYo1aSElAUw?e=vA1Zqn)
+* [Evidencia reunión semana 5]()
+
+## Diseño arquitectónico
+### Diagrama de clases
+![ConceptualModel](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/assets/124113820/8e9099fe-e6fa-4434-aed7-c1287e34907b)
+
+### Diagrama de componentes
+
+### Diagrama de paquetes
