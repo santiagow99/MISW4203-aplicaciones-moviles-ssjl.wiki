@@ -3,7 +3,15 @@
   * [Backlog](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/wiki/Inception#backlog)
   * [Reuniones](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/wiki/Inception#reuniones)
 * [Sprint 1](Sprint-1)
+  * [Documentos](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/wiki/Sprint-1#documentos)
+  * [Aplicación](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/wiki/Sprint-1#aplicaci%C3%B3n)
+  * [Reuniones](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/wiki/Sprint-1#reuniones)
+  * [Diseño arquitectónico](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/wiki/Sprint-1#dise%C3%B1o-arquitect%C3%B3nico)
 * [Sprint 2](Sprint-2)
+  * [Documentos](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/wiki/Sprint-2#documentos)
+  * [Aplicación](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/wiki/Sprint-2#aplicaci%C3%B3n)
+  * [Reuniones](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/wiki/Sprint-2#reuniones)
+  * [Diseño arquitectónico](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/wiki/Sprint-2#dise%C3%B1o-arquitect%C3%B3nico)
 * [Sprint 3](Sprint-3)
 
 ### **[Integrantes](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/wiki#integrantes)**
