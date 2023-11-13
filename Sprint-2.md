@@ -5,8 +5,8 @@
 * [Descargar APK]()
 
 ## Reuniones
-* [Evidencia reunión semana 4](https://uniandes-my.sharepoint.com/:v:/g/personal/c_wilchesv_uniandes_edu_co/EYoCx7QEtR1HjWLOX37yDQ0B3xSr4pnkcPdiYo1aSElAUw?e=vA1Zqn)
-* [Evidencia reunión semana 5]()
+* [Evidencia reunión semana 5](https://uniandes-my.sharepoint.com/:v:/g/personal/c_wilchesv_uniandes_edu_co/EYoCx7QEtR1HjWLOX37yDQ0B3xSr4pnkcPdiYo1aSElAUw?e=vA1Zqn)
+* [Evidencia reunión semana 6]()
 
 ## Diseño arquitectónico
 ### Diagrama de clases
