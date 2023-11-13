@@ -1,6 +1,6 @@
 ## Documentos
 * [Retrospectiva Sprint 2](https://uniandes-my.sharepoint.com/:p:/g/personal/c_wilchesv_uniandes_edu_co/EU3drAteG4pDnEoYko0hm8QBIZdPx6IotZLdRHtX_DdORQ?e=hg5Qo3)
-
+* [Burn down chart Sprint 1](https://uniandes-my.sharepoint.com/:i:/g/personal/c_wilchesv_uniandes_edu_co/EV2kffmttFJKiTKStu4KZ8EBL4JeS4sAd0aazZVyYj9hUg?e=paKohG)
 ## Aplicación
 * [Descargar APK]()
 
