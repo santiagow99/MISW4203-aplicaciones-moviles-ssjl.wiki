@@ -1,5 +1,5 @@
 ## Documentos
-* [Retrospectiva Sprint 2]()
+* [Retrospectiva Sprint 2](https://uniandes-my.sharepoint.com/:p:/g/personal/c_wilchesv_uniandes_edu_co/EYP5vAFtVCtJgAMB4CvRI30BFYKIlOWnLmremhCwjciHcw?e=hqNdoi)
 * [Burn down chart Sprint 2]()
 * [Inventarios pruebas exploratorias](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/files/13262248/Inventarios.pruebas.exploratorias_vinilos.xlsx)
 * [Estrategía de pruebas](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/files/13262558/Estrategia.de.pruebas.pdf)
@@ -8,8 +8,8 @@
 * [Descargar APK]()
 
 ## Reuniones
-* [Evidencia reunión semana 5]()
-* [Evidencia reunión semana 6]()
+* [Evidencia reunión semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/c_wilchesv_uniandes_edu_co/EQAnZJg9zfFArNmR2mz_A6MB9rQ7bu7VZlnh9pdjPs3hHA?e=EW4RL6)
+* [Evidencia reunión semana 8]()
 
 ## Diseño arquitectónico
 ### Diagrama de clases
