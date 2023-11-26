@@ -1,5 +1,5 @@
 ## Documentos
-* [Retrospectiva Sprint 2](https://uniandes-my.sharepoint.com/:p:/g/personal/c_wilchesv_uniandes_edu_co/EU3drAteG4pDnEoYko0hm8QBIZdPx6IotZLdRHtX_DdORQ?e=hg5Qo3)
+* [Retrospectiva Sprint 1](https://uniandes-my.sharepoint.com/:p:/g/personal/c_wilchesv_uniandes_edu_co/EU3drAteG4pDnEoYko0hm8QBIZdPx6IotZLdRHtX_DdORQ?e=hg5Qo3)
 * [Burn down chart Sprint 1](https://uniandes-my.sharepoint.com/:i:/g/personal/c_wilchesv_uniandes_edu_co/EV2kffmttFJKiTKStu4KZ8EBL4JeS4sAd0aazZVyYj9hUg?e=paKohG)
 * [Inventarios pruebas exploratorias](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/files/13262248/Inventarios.pruebas.exploratorias_vinilos.xlsx)
 * [Estrategía de pruebas](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/files/13262558/Estrategia.de.pruebas.pdf)
