@@ -13,6 +13,10 @@
   * [Reuniones](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/wiki/Sprint-2#reuniones)
   * [Diseño arquitectónico](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/wiki/Sprint-2#dise%C3%B1o-arquitect%C3%B3nico)
 * [Sprint 3](Sprint-3)
+  * [Documentos](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/wiki/Sprint-3#documentos)
+  * [Aplicación](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/wiki/Sprint-3#aplicaci%C3%B3n)
+  * [Reuniones](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/wiki/Sprint-3#reuniones)
+  * [Diseño arquitectónico](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/wiki/Sprint-3#dise%C3%B1o-arquitect%C3%B3nico)
 
 ### **[Integrantes](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/wiki#integrantes)**
 * [Compromisos](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/wiki#compromisos)
