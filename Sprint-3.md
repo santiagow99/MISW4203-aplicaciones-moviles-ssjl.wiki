@@ -9,7 +9,7 @@
 
 ## Reuniones
 * [Evidencia reunión semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/c_wilchesv_uniandes_edu_co/EQAnZJg9zfFArNmR2mz_A6MB9rQ7bu7VZlnh9pdjPs3hHA?e=EW4RL6)
-* [Evidencia reunión semana 8]()
+* [Evidencia reunión semana 8](https://uniandes-my.sharepoint.com/:v:/g/personal/c_wilchesv_uniandes_edu_co/EerT8kP_PFpFss-SXBjdBlYB0RkIpUdkpdrLEATxcPpDiQ?e=gzVxAm)
 
 ## Diseño arquitectónico
 ### Diagrama de clases
