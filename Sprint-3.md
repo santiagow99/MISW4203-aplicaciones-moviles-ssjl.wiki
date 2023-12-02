@@ -16,5 +16,7 @@
 ![ConceptualModel](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/assets/124113820/8e9099fe-e6fa-4434-aed7-c1287e34907b)
 
 ### Diagrama de componentes
+![image](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/assets/38675783/10dd1415-143c-49d5-bef2-64a81aba02ee)
+
 
 ### Diagrama de paquetes
