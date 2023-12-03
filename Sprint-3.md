@@ -5,7 +5,7 @@
 * [Estrategía de pruebas](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/files/13262558/Estrategia.de.pruebas.pdf)
 ## Aplicación
 * [Optimizaciones](https://uniandes-my.sharepoint.com/:b:/g/personal/c_wilchesv_uniandes_edu_co/EfhjCXuu311Cg_DyStHQmPkBW1SY0FwlwkMVn9qWRceHLg?e=2EE5lg)
-* [Descargar APK]()
+* [Descargar APK](https://uniandes-my.sharepoint.com/:u:/g/personal/c_wilchesv_uniandes_edu_co/EZIb7jzxOrlKmBOmkzdYrwIBZhqMQ88Rrb7jNPTkEHJlRg?e=dB0kJw)
 
 ## Reuniones
 * [Evidencia reunión semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/c_wilchesv_uniandes_edu_co/EQAnZJg9zfFArNmR2mz_A6MB9rQ7bu7VZlnh9pdjPs3hHA?e=EW4RL6)
