@@ -20,3 +20,4 @@
 
 
 ### Diagrama de paquetes
+![Package Diagram Example_ MVC Structure vpd](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/assets/141884391/1e96aa2b-94ef-40f7-94e4-91735bf97462)
