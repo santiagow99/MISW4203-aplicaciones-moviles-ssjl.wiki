@@ -4,7 +4,7 @@
 * [Inventarios pruebas exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/c_wilchesv_uniandes_edu_co/ESiVIM0h__5DqK87z-AkXc0Bt5xIJxPlNA2yki1oHnNW1A?e=J8daH9)
 * [Estrategía de pruebas](https://github.com/santiagow99/MISW4203-aplicaciones-moviles-ssjl/files/13262558/Estrategia.de.pruebas.pdf)
 ## Aplicación
-* [Optimizaciones]()
+* [Optimizaciones](https://uniandes-my.sharepoint.com/:b:/g/personal/c_wilchesv_uniandes_edu_co/EfhjCXuu311Cg_DyStHQmPkBW1SY0FwlwkMVn9qWRceHLg?e=2EE5lg)
 * [Descargar APK]()
 
 ## Reuniones
